@@ -1,2 +1,3 @@
 # bani-khalgh-site
-Official art portfolio of Majid Patryx – Bani Khalgh
+Official art portfolio of Majid Patryx – 
+Bani Khalgh
